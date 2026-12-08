@@ -1749,6 +1749,16 @@ entries:
     version: 0.1.0
   rpaas-api:
   - apiVersion: v2
+    appVersion: 0.54.1
+    created: "2026-12-08T14:23:21.685538278Z"
+    description: The API of Tsuru/RPaaS
+    digest: 8e3d8e622db58b9551c85f01f133626db26f9081051aa36efc0de8c59b577d2e
+    name: rpaas-api
+    type: application
+    urls:
+    - https://github.com/tsuru/charts/releases/download/rpaas-api-0.11.2/rpaas-api-0.11.2.tgz
+    version: 0.11.2
+  - apiVersion: v2
     appVersion: 0.54.0
     created: "2026-07-21T20:36:57.849438645Z"
     description: The API of Tsuru/RPaaS
@@ -7265,4 +7275,4 @@ entries:
     urls:
     - https://github.com/tsuru/charts/releases/download/tsuru-stack-0.1.0/tsuru-stack-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-11T15:55:22.034269883Z"
+generated: "2026-12-08T14:23:21.686285429Z"
